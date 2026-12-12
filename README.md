@@ -9,10 +9,12 @@ Gimble is a helpful troll that lives under your bridge.
 ## What this contains
 
 This is a parent repository for exploring and centralizing the following evolving components:
-* Initial Python Script  ([Fork of ejq17's firetv-remote](https://ejq17.github.io/firetv-remote/))
+* [Initial Python Script](https://github.com/adarro/firetv-remote/tree/grimble/dev)  ([Fork of ejq17's firetv-remote](https://ejq17.github.io/firetv-remote/))
 * Home Assistant App Harness (formerly known as Add-on)
 * Home Assisatant Integration
 * Lovelace Card (TBD)
+
+Forks will should typically follow a `grimble/dev` branch where appropriate
 
 Components will be added / removed as this project evolves.
 
