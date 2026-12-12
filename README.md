@@ -4,6 +4,8 @@ A Fire TV remote control bridge using the local HTTPS remote API (community docu
 
 Gimble is a helpful troll that lives under your bridge.
 
+The project landing page is published at [adarro.github.io/grimblewyre](https://adarro.github.io/grimblewyre/).
+
 <img src="images/grimble_large.jpg" alt="A Picture of Grimble, the Helpful troll" width="1000">
 
 ## What this contains

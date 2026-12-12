@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="GrimbleWyre is building a local Fire TV remote integration for Home Assistant."
+    >
+    <title>GrimbleWyre — Fire TV remote for Home Assistant</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, sans-serif;
+        background: #111827;
+        color: #f3f4f6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        line-height: 1.6;
+      }
+
+      main {
+        width: min(100% - 2rem, 66rem);
+        margin: 0 auto;
+        padding: 3rem 0 4rem;
+      }
+
+      header {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(14rem, 0.9fr);
+        align-items: center;
+        gap: 2rem;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.15;
+      }
+
+      h1 {
+        max-width: 12ch;
+        margin: 0 0 1rem;
+        font-size: clamp(2.5rem, 7vw, 4.5rem);
+      }
+
+      h2 {
+        margin-top: 0;
+      }
+
+      p {
+        color: #d1d5db;
+      }
+
+      header p {
+        max-width: 42rem;
+        font-size: 1.15rem;
+      }
+
+      img {
+        display: block;
+        width: 100%;
+        border-radius: 1rem;
+      }
+
+      section {
+        max-width: 48rem;
+        margin-top: 3rem;
+      }
+
+      a {
+        color: #93c5fd;
+        text-underline-offset: 0.2em;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+
+      .links a {
+        display: inline-block;
+        padding: 0.65rem 1rem;
+        border: 1px solid #6b7280;
+        border-radius: 0.5rem;
+        text-decoration: none;
+      }
+
+      .links a:hover,
+      .links a:focus-visible {
+        background: #1f2937;
+      }
+
+      footer {
+        margin-top: 3rem;
+        border-top: 1px solid #374151;
+        padding-top: 1rem;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 42rem) {
+        main {
+          padding-top: 2rem;
+        }
+
+        header {
+          grid-template-columns: 1fr;
+        }
+
+        header img {
+          max-height: 22rem;
+          object-fit: cover;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h1>Meet GrimbleWyre</h1>
+          <p>
+            A local Fire TV remote control project for Home Assistant. Control
+            your Fire TV over its HTTPS remote API without ADB, Bluetooth
+            hardware, developer mode, or the Home Assistant App.
+          </p>
+          <div class="links">
+            <a href="https://github.com/adarro/grimblewyre">Explore the project</a>
+            <a href="https://www.home-assistant.io/">Home Assistant</a>
+          </div>
+        </div>
+        <img
+          src="grimble_large.jpg"
+          alt="Grimble, the helpful troll who lives under your bridge"
+          width="1200"
+          height="800"
+        >
+      </header>
+
+      <section>
+        <h2>What we’re building</h2>
+        <p>
+          GrimbleWyre brings together a Fire TV remote library and a Home
+          Assistant integration, with a focus on reliable local control and
+          clear handling of pairing, device availability, and commands.
+        </p>
+        <p>
+          The project is evolving. A standalone app and dashboard card may
+          follow as the integration API takes shape.
+        </p>
+        <div class="links">
+          <a href="https://github.com/adarro/grimblewyre#what-this-contains">
+            Components and project details
+          </a>
+          <a href="https://github.com/adarro/grimblewyre/blob/main/LICENSE">
+            License
+          </a>
+        </div>
+      </section>
+
+      <footer>
+        <p>GrimbleWyre is an independent community project and is not affiliated with Amazon.</p>
+      </footer>
+    </main>
+  </body>
+</html>
