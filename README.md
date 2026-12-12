@@ -1,0 +1,24 @@
+# Project GrimbleWyre
+
+A lightweight Bluetooth remote bridge for Fire TV.
+
+Gimble is a helpful troll that lives under your bridge.
+
+<img src="images/grimble_large.jpg" alt="A Picture of Grimble, the Helpful troll" width="1000">
+
+## What this contains
+
+This is a parent repository for exploring and centralizing the following evolving components:
+* Initial Python Script  ([Fork of ejq17's firetv-remote](https://ejq17.github.io/firetv-remote/))
+* Home Assistant App Harness (formerly known as Add-on)
+* Home Assisatant Integration
+* Lovelace Card (TBD)
+
+Components will be added / removed as this project evolves.
+
+This project's license is available in [LICENSE](LICENSE).
+
+Licenses for submodules are available within their source repositories.
+
+Nods:
+[Grimble Children's Book](https://en.wikipedia.org/wiki/Grimble)

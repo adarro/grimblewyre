@@ -1,0 +1,9 @@
+[submodule "ubiquitous-octo-invention"]
+	path = ubiquitous-octo-invention
+	url = https://github.com/adarro/ubiquitous-octo-invention.git
+[submodule "hass_core"]
+	path = hass_core
+	url = https://github.com/adarro/hass_core
+[submodule "firetv-remote"]
+	path = firetv-remote
+	url = https://github.com/adarro/firetv-remote.git
