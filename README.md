@@ -1,6 +1,6 @@
 # Project GrimbleWyre
 
-A lightweight Bluetooth remote bridge for Fire TV.
+A Fire TV remote control bridge using the local HTTPS remote API (community documented), without requiring ADB, Bluetooth hardware, developer mode, or the Home Assistant App.
 
 Gimble is a helpful troll that lives under your bridge.
 
