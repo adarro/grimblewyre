@@ -164,7 +164,7 @@ Resolve these before finalizing the library API:
 - [ ] Define supported commands, error taxonomy, retry semantics, and TLS policy.
 - [ ] Record protocol and code provenance, including the MIT-licensed firetv-remote POC and other prior art.
 
-**Exit criterion**: [x] The library contract, unique-ID strategy, and supported MVP command matrix are documented.
+**Exit criterion**: [ ] The library contract, unique-ID strategy, and supported MVP command matrix are documented.
 
 ### Phase 1 — Asynchronous Python library
 
@@ -228,7 +228,7 @@ Reassess whether the existing standalone firetv-remote already satisfies this ne
 
 The first public MVP is complete when:
 
-1. [x] A supported Fire TV can be paired without ADB, developer mode, Bluetooth hardware, or the App.
+1. [ ] A supported Fire TV can be paired without ADB, developer mode, Bluetooth hardware, or the App.
 2. [ ] Two televisions can be configured independently without duplicate entries or shared tokens.
 3. [ ] Pairing survives Home Assistant and Fire TV restarts.
 4. [ ] An automation can send navigation and media commands with repeat, delay, and hold behavior.
