@@ -60,10 +60,10 @@ The PIN-based pairing flow (display PIN on TV, verify in UI) is documented acros
 5. Subsequent commands use token for authentication
 
 ## Licensing
-- **GrimbleWyre parent repository**: Project license is available in LICENSE (determine at time of release)
+- **GrimbleWyre parent repository**: Apache License 2.0 (see the parent repository's LICENSE)
 - **firetv-remote POC**: MIT license (see firetv-remote/LICENSE)
 - **Prior art**: Each repository retains its own license; GPL/Apache/etc. as specified
-- **New library**: To be released under MIT or Apache 2.0, pending final decision
+- **New library**: MIT license (see [grimblewyre-firetv/LICENSE](https://github.com/adarro/grimblewyre-firetv/blob/main/LICENSE))
 
 ## Known Protocol Instability
 - Protocol is community-documented and may change with firmware updates
