@@ -25,5 +25,17 @@ This project's license is available in [LICENSE](LICENSE).
 
 Licenses for submodules are available within their source repositories.
 
+## Python client development
+
+Initialize the client submodule and install its editable package with test dependencies:
+
+```shell
+git submodule update --init firetv_client
+cd firetv_client
+python -m pip install -e ".[test]"
+```
+
+See the client [development environment guide](firetv_client/README.md) for virtual-environment options and its [Podman test images](firetv_client/containers/README.md) for running isolated manager checks without installing extra environment managers on the host.
+
 Nods:
 [Grimble Children's Book](https://en.wikipedia.org/wiki/Grimble)

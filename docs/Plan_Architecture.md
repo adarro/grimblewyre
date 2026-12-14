@@ -5,7 +5,7 @@ This document describes the plan for implementing a Fire TV remote control integ
 ## Current status (2026-12-13)
 
 - **Architecture:** The integration-first direction and supporting design decisions are documented in ADR-00 through ADR-07. These are design records, not evidence of real-device validation.
-- **Python client:** The early asynchronous client package is maintained in the public [grimblewyre-firetv repository](https://github.com/adarro/grimblewyre-firetv) and checked out here as the `firetv_client/` submodule at version `0.1.0.dev1`. Its wheel and sdist build, and its initial pytest suite passes. It is not yet published to PyPI or a complete implementation of the contract below.
+- **Python client:** The early asynchronous client package is maintained in the public [grimblewyre-firetv repository](https://github.com/adarro/grimblewyre-firetv) and checked out here as the `firetv_client/` submodule at version `0.1.0.dev1`. Package modules use the `src/firetv_client/` layout. Its wheel and sdist build, and its initial pytest suite passes. It is not yet published to PyPI or a complete implementation of the contract below.
 - **Home Assistant integration:** Not implemented. No Grimblewyre integration files are present in the `hass_core` checkout.
 - **Home Assistant App:** The `ubiquitous-octo-invention` repository currently contains a generic example-app blueprint, not a Grimblewyre app.
 - **Dashboard card:** Not started.
