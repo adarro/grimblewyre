@@ -7,3 +7,6 @@
 [submodule "firetv-remote"]
 	path = firetv-remote
 	url = https://github.com/adarro/firetv-remote.git
+[submodule "firetv_client"]
+	path = firetv_client
+	url = https://github.com/adarro/grimblewyre-firetv.git

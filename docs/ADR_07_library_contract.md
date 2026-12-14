@@ -4,7 +4,7 @@
 Define the contract between the Python library and its consumers (the Home Assistant integration and potentially other users). The library has no Home Assistant dependencies and is designed to be framework-agnostic.
 
 ## Library Boundary
-The library is the "Grimblewyre Fire TV client" - a standalone async Python package with no Home Assistant dependencies. It is published to PyPI and version-pinned by the integration.
+The library is the "Grimblewyre Fire TV client" - a standalone async Python package with no Home Assistant dependencies. Its source is maintained in the [grimblewyre-firetv repository](https://github.com/adarro/grimblewyre-firetv), and the parent project includes that repository as a submodule.
 
 ### What the Library Owns
 - Protocol details and Fire TV communication
@@ -69,9 +69,10 @@ cfg = {
 - Library never disables TLS verification globally
 
 ## Publishing Contract
-- Library published to PyPI under package name `grimblewyre` (provisional)
-- Exact version pinned in integration's `manifest.json` under `dependencies`
-- Example: `dependencies: ["grimblewyre>=0.1.0,<0.2.0"]`
+- Distribution name: `grimblewyre-firetv` (from the current `pyproject.toml`)
+- Current version: `0.1.0.dev1`; no PyPI release has been made yet
+- Library is licensed under MIT (see the repository's `LICENSE`)
+- Before integration use, publish a release and pin that exact version in the integration's `manifest.json` under `dependencies`
 - Library follows [SemVer](https://semver.org/); breaking changes increment minor version
 - CI passes without hardware (automated tests mock the API)
 - Release documentation and changelog maintained
