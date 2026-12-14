@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "truthencode",
+        "projectKey": "adarro_grimblewyre"
+    }
+}
