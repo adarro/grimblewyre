@@ -63,7 +63,7 @@ The PIN-based pairing flow (display PIN on TV, verify in UI) is documented acros
 - **GrimbleWyre parent repository**: Apache License 2.0 (see the parent repository's LICENSE)
 - **firetv-remote POC**: MIT license (see firetv-remote/LICENSE)
 - **Prior art**: Each repository retains its own license; GPL/Apache/etc. as specified
-- **New library**: MIT license (see [grimblewyre-firetv/LICENSE](https://github.com/adarro/grimblewyre-firetv/blob/main/LICENSE))
+- **New library**: MIT license (see [grimblewyre-firetv/LICENSE](https://github.com/truthencode/grimblewyre-firetv/blob/main/LICENSE))
 
 ## Known Protocol Instability
 - Protocol is community-documented and may change with firmware updates

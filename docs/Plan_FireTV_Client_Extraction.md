@@ -10,7 +10,7 @@ Move the standalone asynchronous Python client from this repository into its own
 
 ## Destination
 
-- Repository: [adarro/grimblewyre-firetv](https://github.com/adarro/grimblewyre-firetv), public.
+- Repository: [truthencode/grimblewyre-firetv](https://github.com/truthencode/grimblewyre-firetv), public.
 - Distribution name: `grimblewyre-firetv`; Python import name: `firetv_client`.
 - The parent repository keeps the submodule at `firetv_client/`.
 

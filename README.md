@@ -4,7 +4,7 @@ A Fire TV remote control bridge using the local HTTPS remote API (community docu
 
 Gimble is a helpful troll that lives under your bridge.
 
-The project landing page is published at [adarro.github.io/grimblewyre](https://adarro.github.io/grimblewyre/).
+The project landing page is published at [truthencode.github.io/grimblewyre](https://truthencode.github.io/grimblewyre/).
 
 <img src="docs/images/grimble_large.jpg" alt="A Picture of Grimble, the Helpful troll" width="1000">
 
@@ -12,7 +12,7 @@ The project landing page is published at [adarro.github.io/grimblewyre](https://
 
 This is a parent repository for exploring and centralizing the following evolving components:
 * [Initial Python Script](https://github.com/adarro/firetv-remote/tree/grimble/dev)  ([Fork of ejq17's firetv-remote](https://ejq17.github.io/firetv-remote/))
-* [Async Python Fire TV client](https://github.com/adarro/grimblewyre-firetv) (also checked out here as the `firetv_client` submodule)
+* [Async Python Fire TV client](https://github.com/truthencode/grimblewyre-firetv) (also checked out here as the `firetv_client` submodule)
 * Home Assistant App Harness (formerly known as Add-on)
 * Home Assisatant Integration
 * Lovelace Card (TBD)

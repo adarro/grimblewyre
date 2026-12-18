@@ -5,7 +5,7 @@ This document describes the plan for implementing a Fire TV remote control integ
 ## Current status (2026-12-13)
 
 - **Architecture:** The integration-first direction and supporting design decisions are documented in ADR-00 through ADR-07. These are design records, not evidence of real-device validation.
-- **Python client:** The early asynchronous client package is maintained in the public [grimblewyre-firetv repository](https://github.com/adarro/grimblewyre-firetv) and checked out here as the `firetv_client/` submodule at version `0.1.0.dev1`. Its wheel and sdist build, and its initial pytest suite passes. It is not yet published to PyPI or a complete implementation of the contract below.
+- **Python client:** The early asynchronous client package is maintained in the public [grimblewyre-firetv repository](https://github.com/truthencode/grimblewyre-firetv) and checked out here as the `firetv_client/` submodule at version `0.1.0.dev1`. Its wheel and sdist build, and its initial pytest suite passes. It is not yet published to PyPI or a complete implementation of the contract below.
 - **Home Assistant integration:** Not implemented. No Grimblewyre integration files are present in the `hass_core` checkout.
 - **Home Assistant App:** The `ubiquitous-octo-invention` repository currently contains a generic example-app blueprint, not a Grimblewyre app.
 - **Dashboard card:** Not started.
@@ -236,7 +236,7 @@ The separate `ubiquitous-octo-invention` repository currently contains a generic
 
 - R.1 [x] Keep the parent repository for architecture, ADRs, roadmaps, and links.
 - R.2 [x] Keep firetv-remote as the POC and standalone-browser reference.
-- R.3 [x] Keep the client in its own repository rather than turning the zero-dependency POC into a mandatory Home Assistant runtime service. It is checked out here as the [`firetv_client/` submodule](https://github.com/adarro/grimblewyre-firetv); see [the client extraction plan](./Plan_FireTV_Client_Extraction.md).
+- R.3 [x] Keep the client in its own repository rather than turning the zero-dependency POC into a mandatory Home Assistant runtime service. It is checked out here as the [`firetv_client/` submodule](https://github.com/truthencode/grimblewyre-firetv); see [the client extraction plan](./Plan_FireTV_Client_Extraction.md).
 - R.4 [ ] Create a dedicated integration repository instead of treating the hass_core fork as the integration package.
 - R.5 [ ] Defer card and App repositories until their phases begin.
 - R.6 [ ] Avoid adding empty submodules; pin active submodules to deliberate commits and document update procedures.

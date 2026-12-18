@@ -4,7 +4,7 @@
 Define the contract between the Python library and its consumers (the Home Assistant integration and potentially other users). The library has no Home Assistant dependencies and is designed to be framework-agnostic.
 
 ## Library Boundary
-The library is the "Grimblewyre Fire TV client" - a standalone async Python package with no Home Assistant dependencies. Its source is maintained in the [grimblewyre-firetv repository](https://github.com/adarro/grimblewyre-firetv), and the parent project includes that repository as a submodule.
+The library is the "Grimblewyre Fire TV client" - a standalone async Python package with no Home Assistant dependencies. Its source is maintained in the [grimblewyre-firetv repository](https://github.com/truthencode/grimblewyre-firetv), and the parent project includes that repository as a submodule.
 
 ### What the Library Owns
 - Protocol details and Fire TV communication
