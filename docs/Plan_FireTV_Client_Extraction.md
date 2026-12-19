@@ -2,7 +2,7 @@
 
 ## Status
 
-Implemented on `feat/extract-firetv-client`. The public repository is live, the package is pinned as a parent-repository submodule, and a clean checkout passed build and test validation. No PyPI release has been made.
+Implemented on `feat/extract-firetv-client`. The public repository is live, the package is pinned as a parent-repository submodule, and a clean checkout passed build and test validation. Released to PyPI as v0.1.1.
 
 ## Goal
 

@@ -70,7 +70,7 @@ cfg = {
 
 ## Publishing Contract
 - Distribution name: `grimblewyre-firetv` (from the current `pyproject.toml`)
-- Current version: `0.1.0.dev1`; no PyPI release has been made yet
+- Current version: `0.1.1`; published to PyPI
 - Library is licensed under MIT (see the repository's `LICENSE`)
 - Before integration use, publish a release and pin that exact version in the integration's `manifest.json` under `dependencies`
 - Library follows [SemVer](https://semver.org/); breaking changes increment minor version
